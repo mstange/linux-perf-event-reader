@@ -734,6 +734,43 @@ pub const PERF_REG_ARM64_SP: u64 = 31;
 pub const PERF_REG_ARM64_PC: u64 = 32;
 pub const PERF_REG_ARM64_MAX: u64 = 33;
 
+pub const PERF_REG_LOONGARCH_PC: u64 = 0;
+/// `ra` in the LoongArch psABI
+pub const PERF_REG_LOONGARCH_R1: u64 = 1;
+pub const PERF_REG_LOONGARCH_R2: u64 = 2;
+/// `sp` in the LoongArch psABI
+pub const PERF_REG_LOONGARCH_R3: u64 = 3;
+pub const PERF_REG_LOONGARCH_R4: u64 = 4;
+pub const PERF_REG_LOONGARCH_R5: u64 = 5;
+pub const PERF_REG_LOONGARCH_R6: u64 = 6;
+pub const PERF_REG_LOONGARCH_R7: u64 = 7;
+pub const PERF_REG_LOONGARCH_R8: u64 = 8;
+pub const PERF_REG_LOONGARCH_R9: u64 = 9;
+pub const PERF_REG_LOONGARCH_R10: u64 = 10;
+pub const PERF_REG_LOONGARCH_R11: u64 = 11;
+pub const PERF_REG_LOONGARCH_R12: u64 = 12;
+pub const PERF_REG_LOONGARCH_R13: u64 = 13;
+pub const PERF_REG_LOONGARCH_R14: u64 = 14;
+pub const PERF_REG_LOONGARCH_R15: u64 = 15;
+pub const PERF_REG_LOONGARCH_R16: u64 = 16;
+pub const PERF_REG_LOONGARCH_R17: u64 = 17;
+pub const PERF_REG_LOONGARCH_R18: u64 = 18;
+pub const PERF_REG_LOONGARCH_R19: u64 = 19;
+pub const PERF_REG_LOONGARCH_R20: u64 = 20;
+pub const PERF_REG_LOONGARCH_R21: u64 = 21;
+/// `fp` in the LoongArch psABI
+pub const PERF_REG_LOONGARCH_R22: u64 = 22;
+pub const PERF_REG_LOONGARCH_R23: u64 = 23;
+pub const PERF_REG_LOONGARCH_R24: u64 = 24;
+pub const PERF_REG_LOONGARCH_R25: u64 = 25;
+pub const PERF_REG_LOONGARCH_R26: u64 = 26;
+pub const PERF_REG_LOONGARCH_R27: u64 = 27;
+pub const PERF_REG_LOONGARCH_R28: u64 = 28;
+pub const PERF_REG_LOONGARCH_R29: u64 = 29;
+pub const PERF_REG_LOONGARCH_R30: u64 = 30;
+pub const PERF_REG_LOONGARCH_R31: u64 = 31;
+pub const PERF_REG_LOONGARCH_MAX: u64 = PERF_REG_LOONGARCH_R31 + 1;
+
 pub const PERF_SAMPLE_REGS_ABI_32: u64 = 1;
 pub const PERF_SAMPLE_REGS_ABI_64: u64 = 2;
 
